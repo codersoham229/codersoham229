@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Soham Malekar
 
-### Blockchain Developer • Cybersecurity Enthusiast • Frontend Developer • AI Developer • Quantum Technology Learner
+### Blockchain Developer • Cybersecurity Analyst • Frontend Developer • AI Developer • Quantum Technology Learner
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00E7FF&center=true&vCenter=true&width=700&lines=Building+Decentralized+Applications;Cybersecurity+Enthusiast;Hackathon+Builder;Frontend+Developer;Learning+AI+%26+Quantum+Technology;Always+Building+🚀" />
 
